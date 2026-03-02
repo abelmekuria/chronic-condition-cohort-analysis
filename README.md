@@ -1,3 +1,10 @@
+# 🏥 Chronic Condition Cohort Analysis  
+Healthcare Claims Analytics Project (SQL + Tableau)
+
+![SQL](https://img.shields.io/badge/SQL-PostgreSQL-blue)
+![BI](https://img.shields.io/badge/BI-Tableau-orange)
+![Domain](https://img.shields.io/badge/Domain-Healthcare-green)
+
 Chronic Condition Cohort Analysis
 
 Healthcare Claims Analytics Project
@@ -35,3 +42,4 @@ PostgreSQL, SQL (CTEs, window functions), Tableau Public
 Dashboard
 
 https://public.tableau.com/app/profile/ab.mk/viz/ChronicConditionCohortHealthcareAnalyticsDashboard/Dashboard1
+
